@@ -1,0 +1,25 @@
+@media(max-width: 1024px) {
+    body {
+        height: auto;
+    }
+    .testimonials {
+        display: grid;
+        grid-template-areas:
+            "daniel daniel jonathan"             
+            "jeanette patrick patrick" 
+            "kira kira kira" ;
+        grid-template-columns: repeat(3, 1fr);         
+    }
+    .quote {
+        display: none;
+    }
+}
+
+@media(max-width: 768px) {
+    
+    .testimonials {
+        display: flex;
+        flex-direction: column;    
+    }
+}
+

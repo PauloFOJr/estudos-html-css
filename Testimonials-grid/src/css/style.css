@@ -1,0 +1,118 @@
+body {
+    background-color: hsl(0, 0%, 81%);
+    font-family: "Barlow Semi Condensed", sans-serif;
+    display: flex;
+    height: 100vh;
+    justify-self: center;
+    align-items: center;
+    max-width: 1440px;
+    
+}
+
+.testimonials {
+    display: grid;
+    grid-template-areas:
+        "daniel daniel jonathan kira" 
+        "jeanette patrick patrick kira" ;
+    grid-template-columns: repeat(4, 1fr);    
+    grid-gap: 30px;
+    padding: 30px;
+}
+
+.cabecalho {
+    display: flex;
+    padding: 32px 35px 20px 35px;
+    gap: 20px;
+}
+
+.identificacao {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.testemunho {
+    border-radius: 10px;
+    box-shadow: 50px 100px 50px rgba(0, 0, 0, 0.25);
+}
+
+.daniel {
+    grid-area: daniel;
+    background-color: hsl(263, 55%, 52%);
+    color: hsl(260, 100%, 95%);
+    position: relative;
+     
+}
+
+.jonathan {
+    grid-area: jonathan;
+    background-color: hsl(217, 19%, 35%);
+    color: hsl(0, 0%, 81%);
+}
+
+.kira {
+    grid-area: kira;
+    background-color: hsl(214, 17%, 92%);
+    color: hsl(219, 29%, 14%);
+}
+
+.jeanette {
+    grid-area: jeanette;
+    background-color: hsl(214, 17%, 92%);
+    color: hsl(219, 29%, 14%);
+}
+
+.patrick {
+    grid-area: patrick;
+    background-color: hsl(0, 0%, 7%);
+    color: hsl(214, 17%, 92%);
+}
+.quote {
+    position: absolute;
+    top: 15px;
+    right: 100px;
+}
+
+a img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.nome {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.verificado {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.texto-destacado {
+    font-size: 23px;
+    font-weight: 600;
+    padding: 0 35px;
+    position: relative;
+}
+
+.texto-secundario {
+    font-size: 15.8px;
+    padding: 10px 35px 30px 35px;
+    line-height: 20px;
+    padding-bottom: 30px;
+}
+
+.daniel .cabecalho img{
+    width: 35px;
+    height: 35px;
+    border: 2px solid hsl(264, 82%, 80%);
+    border-radius:  50%;
+}
+
+.patrick  img{
+    width: 35px;
+    height: 35px;
+    border: 2px solid hsl(264, 82%, 80%);
+    border-radius:  50%;
+}
